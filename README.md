@@ -1,7 +1,8 @@
 # Desa Malam — Survival Game
 
-![Rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/rank.svg)
-![Reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/reward.svg)
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 A survival game about defending a small village through the night. By day you gather wood, stone and wheat, build fences, watch towers and farms; by night shadow wolves, bog imps and shades crawl out of the dark and attack the village. Keep fed, keep the fences standing, and survive until dawn.
 
