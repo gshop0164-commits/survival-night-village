@@ -1,7 +1,7 @@
 # Desa Malam — Survival Game
 
-![Rank](https://makefun.gg/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/rank.svg)
-![Reward](https://makefun.gg/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/reward.svg)
+![Rank](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/rank.svg)
+![Reward](https://make.fun/badge/best-survival-game-20261130-2200/gshop0164-commits/survival-night-village/reward.svg)
 
 A survival game about defending a small village through the night. By day you gather wood, stone and wheat, build fences, watch towers and farms; by night shadow wolves, bog imps and shades crawl out of the dark and attack the village. Keep fed, keep the fences standing, and survive until dawn.
 
